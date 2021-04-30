@@ -24,4 +24,6 @@ meteor
 
 Visited the app running at <http://localhost:3000/>
 
+<img src="img/initial_app.png">
+
 Yay!
