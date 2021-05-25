@@ -2,7 +2,7 @@ Some pages should only be accessible to users who have signed in (e.g. `/profile
 
 Those pages redirect to the sign-in page.
 
-```
+```js
   // If user is logged in, let them in
   if (user) {
     return (
