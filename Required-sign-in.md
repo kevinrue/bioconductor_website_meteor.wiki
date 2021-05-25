@@ -3,8 +3,21 @@ Some pages should only be accessible to users who have signed in (e.g. `/profile
 Those pages redirect to the sign-in page.
 
 ```
-  if (!user) {
-  	return <Redirect to='/signin'/>;
+  // If user is logged in, let them in
+  if (user) {
+    return (
+      <div>
+        ...
+      </div>
+    )
+  } else {
+    // If user is logging in, give them more time
+    if (isLoggingIn) {
+      return <Redirect to={location.pathname} />;
+    } else {
+      // If user is neither logged in nor logging in, redirect them to the signin page
+      return <Redirect to='/signin' />;
+    }
   }
 ```
 
