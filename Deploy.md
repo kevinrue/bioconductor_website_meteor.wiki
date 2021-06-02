@@ -1,7 +1,7 @@
 # Free
 
 ```bash
-meteor deploy bioconductor.meteorapp.com --free --mongo
+meteor deploy bioconductor.meteorapp.com --free --mongo --settings production.json
 ```
 
 The command above often prints the following message:
