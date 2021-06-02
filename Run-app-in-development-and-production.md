@@ -1,4 +1,12 @@
-# Free
+## Run app locally
+
+```bash
+meteor --settings development.json
+```
+
+## Deploy app in production
+
+### Free
 
 ```bash
 meteor deploy bioconductor.meteorapp.com --free --mongo --settings production.json
