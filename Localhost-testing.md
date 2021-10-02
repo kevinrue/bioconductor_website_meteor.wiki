@@ -1,0 +1,2 @@
+- Change directory to the root of the project
+- Run the command `meteor`
