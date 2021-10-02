@@ -1,2 +1,2 @@
 - Change directory to the root of the project
-- Run the command `meteor`
+- Run the command `meteor --settings development.json`
